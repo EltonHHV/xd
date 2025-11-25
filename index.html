@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Elton - Presencia Digital para Emprendedores</title>
+
+<style>
+    :root{
+        --color-primary:#1A73E8;
+        --color-secondary:#0E1B2B;
+        --color-light:#f5f7fa;
+        --color-dark:#1f1f1f;
+    }
+
+    body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+        background:var(--color-light);
+        color:var(--color-secondary);
+        line-height:1.6;
+    }
+
+    header{
+        background:var(--color-primary);
+        color:white;
+        padding:40px 20px;
+        text-align:center;
+    }
+
+    header h1{
+        margin:0;
+        font-size:2.5rem;
+        letter-spacing:1px;
+    }
+
+    section{
+        padding:40px 20px;
+        max-width:900px;
+        margin:auto;
+    }
+
+    h2{
+        margin-top:0;
+        color:var(--color-primary);
+    }
+
+    p{
+        margin-bottom:20px;
+        font-size:1.05rem;
+    }
+
+    .contact-card{
+        background:white;
+        padding:25px 20px;
+        border-radius:8px;
+        box-shadow:0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    .contact-item{
+        margin:12px 0;
+        font-size:1.05rem;
+    }
+
+    a{
+        color:var(--color-primary);
+        text-decoration:none;
+    }
+
+    a:hover{
+        text-decoration:underline;
+    }
+
+    /* Acordeones legales */
+    .accordion{
+        background:white;
+        border-radius:8px;
+        margin-bottom:15px;
+        box-shadow:0 2px 6px rgba(0,0,0,0.08);
+        overflow:hidden;
+    }
+
+    .accordion summary{
+        cursor:pointer;
+        padding:15px 20px;
+        font-size:1.1rem;
+        font-weight:bold;
+        color:var(--color-primary);
+        list-style:none;
+    }
+
+    .accordion summary::-webkit-details-marker{
+        display:none;
+    }
+
+    .accordion div{
+        padding:0 20px 20px 20px;
+        font-size:0.98rem;
+        color:var(--color-secondary);
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        font-size:0.9rem;
+        color:var(--color-dark);
+        background:#e8ecf3;
+        margin-top:40px;
+    }
+
+    /* Responsivo */
+    @media (max-width:600px){
+        header h1{
+            font-size:2rem;
+        }
+        p, .contact-item{
+            font-size:1rem;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Elton</h1>
+</header>
+
+<section id="sobre-nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+        En <strong>ELTON</strong> ayudamos a emprendedores, pequeñas empresas y profesionales independientes a mejorar su presencia digital, optimizar sus procesos y potenciar sus ventas a través de soluciones modernas, prácticas y accesibles.
+    </p>
+    <p>
+        Nuestro enfoque combina estrategia, diseño, tecnología y automatización para que puedas crecer sin complicaciones y con la seguridad de contar con un aliado confiable.
+    </p>
+
+    <h3 style="color:var(--color-primary); margin-top:30px;">Misión / Visión</h3>
+    <p>
+        Impulsar el crecimiento digital de quienes emprenden, brindando herramientas simples, efectivas y adaptadas a sus necesidades.
+    </p>
+</section>
+
+<section id="contacto">
+    <h2>Contáctanos</h2>
+
+    <div class="contact-card">
+        <div class="contact-item"><strong>Teléfono:</strong> <a href="tel:+51929504548">+51 929 504 548</a></div>
+        <div class="contact-item"><strong>Correo:</strong> <a href="mailto:contacto@elton.com">contacto@elton.com</a></div>
+        <div class="contact-item"><strong>Dirección:</strong> Jr. José Olaya 130, Chimbote, Perú</div>
+        <div class="contact-item">
+            <strong>Redes Sociales:</strong><br>
+            <a href="https://facebook.com/elton" target="_blank">@elton en Facebook</a><br>
+            <a href="https://instagram.com/elton" target="_blank">@elton en Instagram</a><br>
+            <a href="https://tiktok.com/@elton" target="_blank">@elton en TikTok</a>
+        </div>
+    </div>
+</section>
+
+<section id="legales">
+    <h2>Políticas y Avisos Legales</h2>
+
+    <!-- Política de Privacidad -->
+    <details class="accordion">
+        <summary>Política de Privacidad</summary>
+        <div>
+            En ELTON valoramos y respetamos la privacidad de nuestros usuarios. Los datos personales recopilados serán utilizados únicamente con su consentimiento explícito y con fines relacionados con la comunicación, soporte y prestación de nuestros servicios.
+            <br><br>
+            No compartimos, vendemos ni transferimos información personal a terceros, excepto cuando sea estrictamente necesario para cumplir con obligaciones legales aplicables.
+            <br><br>
+            El usuario tiene derecho a solicitar la actualización, rectificación o eliminación de sus datos en cualquier momento. El uso de este sitio implica la aceptación de esta Política de Privacidad.
+        </div>
+    </details>
+
+    <!-- Términos y Condiciones -->
+    <details class="accordion">
+        <summary>Términos y Condiciones de Servicio</summary>
+        <div>
+            El uso de los servicios ofrecidos por ELTON implica la aceptación de los presentes términos. El usuario se compromete a utilizar nuestros recursos de forma ética, respetuosa y conforme a la ley.
+            <br><br>
+            ELTON se reserva el derecho de actualizar o modificar estos Términos en cualquier momento. El usuario será responsable de revisar periódicamente esta sección para mantenerse informado.
+            <br><br>
+            El incumplimiento de las reglas de uso podrá resultar en la suspensión o cancelación del acceso a los servicios.
+        </div>
+    </details>
+
+    <!-- Aviso Legal -->
+    <details class="accordion" open>
+        <summary>Aviso Legal / Disclaimer</summary>
+        <div style="text-transform:lowercase;">
+            todos los derechos reservados. no creamos ni promovemos productos para cambiar de vida de las personas de la noche a la mañana. tampoco podemos prometer resultados y advertimos que nuestros resultados o los resultados de testimoniales no son resultados típicos y no significa que quien contrate nuestros productos o servicios pueda conseguir resultados similares. es posible que no consiga ningún resultado, especialmente si no pone en práctica lo que aprende.
+            <br><br>
+            this site is not a part of the facebook website or facebook inc. additionally, this site is not endorsed by facebook in any way. facebook is a trademark of facebook, inc. esta página no es parte de facebook. facebook es una marca registrada de facebook.
+            <br><br>
+            Copyright 2025 [elton]. Todos los Derechos Reservados
+        </div>
+    </details>
+
+</section>
+
+<footer>
+    © 2025 ELTON — Todos los Derechos Reservados
+</footer>
+
+</body>
+</html>
